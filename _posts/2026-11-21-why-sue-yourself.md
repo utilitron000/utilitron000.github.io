@@ -41,7 +41,8 @@ Irreplaceable was founded by [Alexander McCoy](https://alexandermccoy.org/about)
 There has been previous reporting of [shenanigans](https://pivot-to-ai.com/2026/09/02/your-guide-to-astroturf-fake-anti-ai-groups/) by Irreplaceable, including a $2000 per week job listing for a "grassroots" student organizer position. They have been previously identified as an Astroturf anti-AI group. As discussed by Gerard on Pivot to AI, Irreplaceable's Jeremy Ornstein concurrently works on the Public Affairs team at the Center for AI Safety.
 
 
-#### Website Description
+#### [Stated Goal](https://irreplaceable.org/founders-note)
+"Right now some of the most important decisions on Earth are being made in a handful of rooms in northern California by people who will never meet our kids, and who have said out loud, in public and in interviews and in their own safety reports, that they are building something that could go catastrophically wrong, and that they intend to keep building it anyway because the money is too good to stop."
 
 
 #### Lawsuit Description
@@ -53,8 +54,8 @@ There has been previous reporting of [shenanigans](https://pivot-to-ai.com/2026/
 
 
 
-#### Website Description
-
+#### [Stated Goal](https://www.citizen.org/about/)
+"Corporations have their lobbyists in Washington, D.C. The people need advocates too. That’s where we come in."
 
 #### Lawsuit Description
 
@@ -64,7 +65,8 @@ There has been previous reporting of [shenanigans](https://pivot-to-ai.com/2026/
 
 
 
-#### Website Description
+#### [Stated Goal](https://heatinitiative.org/about/)
+"At Heat Initiative, we are done watching child safety be deprioritized when Big Tech decides it’s in the way of profit. We are incensed. We are no longer interested in buttoned-up advocacy.  We are here to apply strategic pressure. We translate outrage into action. And we do it with the urgency, precision, and fierce sense of purpose kids deserve. We are here to keep turning up the heat."
 
 
 #### Lawsuit Description
@@ -78,7 +80,7 @@ There has been previous reporting of [shenanigans](https://pivot-to-ai.com/2026/
         - Jaan Tallinn was an early investor and board member at DeepMind, as well as leading the series A funding round for Anthropic
         - 
 
-#### Website Description
+#### [Stated Goal]()
 
 
 ### [Future of Life Institute](https://futureoflife.org/)
@@ -87,7 +89,7 @@ There has been previous reporting of [shenanigans](https://pivot-to-ai.com/2026/
         https://forum.effectivealtruism.org/topics/future-of-life-institute
 
 
-#### Website Description
+#### [Stated Goal]()
 
 
 
@@ -97,8 +99,8 @@ There has been previous reporting of [shenanigans](https://pivot-to-ai.com/2026/
 
     - Moskovitz founded Good Ventures in 2011, which partnered closely with GiveWell. (This was the beginning of the EA movement and led to the birth of Coefficient Giving.)
 
-#### Website Description
 
+#### [Stated Goal]()
 
 
 
