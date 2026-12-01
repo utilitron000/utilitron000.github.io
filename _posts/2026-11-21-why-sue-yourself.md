@@ -24,8 +24,7 @@ The Alliance for Secure AI was founded by Brendan Steinhauser, (a former Tea Par
 
 
 #### [Stated Goal](https://secureainow.org/mission/)
-"We defend humanity in the age of advanced artificial intelligence."
-"The Alliance for Secure AI exists to drive the narrative about the need to secure AI for America — and all of humanity."
+"We defend humanity in the age of advanced artificial intelligence... The Alliance for Secure AI exists to drive the narrative about the need to secure AI for America — and all of humanity."
 
 
 #### Lawsuit Description
@@ -75,12 +74,14 @@ There has been previous reporting of [shenanigans](https://pivot-to-ai.com/2026/
 
 ## Funding
 ### [Center for AI Safety](https://safe.ai/)
-- [Funded](https://grantedai.com/grants/center-for-ai-safety-cais-future-of-life-institute-e3eda765) by the Future of Life Institute.
+The Center for AI Safety [Funded](https://grantedai.com/grants/center-for-ai-safety-cais-future-of-life-institute-e3eda765) by the Future of Life Institute.
 
         - Jaan Tallinn was an early investor and board member at DeepMind, as well as leading the series A funding round for Anthropic
         - 
 
-#### [Stated Goal]()
+#### [Stated Goal](https://safe.ai/about)
+"Our mission is to reduce societal-scale risks from artificial intelligence."
+
 
 
 ### [Future of Life Institute](https://futureoflife.org/)
@@ -89,15 +90,17 @@ There has been previous reporting of [shenanigans](https://pivot-to-ai.com/2026/
         https://forum.effectivealtruism.org/topics/future-of-life-institute
 
 
-#### [Stated Goal]()
-
-
+#### [Stated Goal](https://futureoflife.org/)
+"Steering transformative technology towards benefiting life and away from extreme large-scale risks."
 
 
 ### [Coefficient Giving](https://coefficientgiving.org/) (formerly Open Philanthropy)
-- Founded by Dustin Moskovitz and his girlfriend
+Coefficient Giving began as a collaboration between [GiveWell]() and [Good Ventures]()
+founded by Dustin Moskovitz and Cari Tuna
 
-    - Moskovitz founded Good Ventures in 2011, which partnered closely with GiveWell. (This was the beginning of the EA movement and led to the birth of Coefficient Giving.)
+Moskovitz founded Good Ventures in 2011, which partnered closely with GiveWell. This partnership led to the creation of [GiveWell Labs](). By 2013, GiveWell Labs had moved beyond traditional philanthropy and leaned heavily into existential threats to humanity, with "rogue AI" being their primary focus.
+
+In 2014 GiveWell Labs became the Open Philanthropy Project.
 
 
 #### [Stated Goal]()
